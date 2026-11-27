@@ -1,3 +1,5 @@
+using AntdUI;
+
 namespace ScamJam.UI
 {
     internal static class Program
@@ -11,6 +13,9 @@ namespace ScamJam.UI
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+            Application.SetColorMode(SystemColorMode.System);
+            AntdUI.Config.TextRenderingHighQuality = true;
+            AntdUI.Config.TextRenderingHint = System.Drawing.Text.TextRenderingHint.AntiAliasGridFit;
             Application.Run(new CustomApplicationContext());
         }
     }

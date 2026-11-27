@@ -1,22 +1,21 @@
-﻿
-using System;
+﻿using System;
+using System.Collections.Generic;
 using System.ComponentModel;
+using System.Data;
 using System.Drawing;
+using System.Text;
 using System.Windows.Forms;
 
 namespace ScamJam.UI
 {
-    public partial class StatusWindow : Form
+    public partial class TrayForm : AntdUI.BorderlessForm
     {
-        #region Constructors
-
-        public StatusWindow()
+        public TrayForm()
         {
             InitializeComponent();
-
         }
 
-        #endregion
+        
 
         #region Overridden Members
 
@@ -29,8 +28,8 @@ namespace ScamJam.UI
 
         #endregion
 
-        private SettingsDialog _settings;
-        private SettingsDialog Settings
+        private SettingsForm _settings;
+        private SettingsForm Settings
         {
             get { return _settings; }
             set { _settings = value; }
@@ -39,18 +38,18 @@ namespace ScamJam.UI
 
         internal void ShowSettings()
         {
-            if (Utilities.GetOpenFormInstance<StatusWindow>() is not null)
+            if (Utilities.GetOpenFormInstance<TrayForm>() is not null)
             {
                 Dispose();
             }
-            if (Utilities.GetOpenFormInstance<SettingsDialog>() is null)
+            if (Utilities.GetOpenFormInstance<SettingsForm>() is null)
             {
-                using (Settings = new SettingsDialog())
+                using (Settings = new SettingsForm())
                     Settings.ShowDialog();
             }
             else
             {
-                var s = Utilities.GetOpenFormInstance<SettingsDialog>();
+                var s = Utilities.GetOpenFormInstance<SettingsForm>();
                 if (s is not null)
                 {
                     s.Activate();
@@ -58,7 +57,7 @@ namespace ScamJam.UI
             }
         }
 
-        private void openSettingsButton_Click(object sender, EventArgs e)
+        private void trayForm_settingsButton_Click(object sender, EventArgs e)
         {
             ShowSettings();
         }

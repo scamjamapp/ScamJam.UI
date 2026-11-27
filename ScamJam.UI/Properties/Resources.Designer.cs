@@ -73,10 +73,20 @@ namespace ScamJam.UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
         /// </summary>
-        internal static System.Drawing.Icon IconNeutral {
+        internal static System.Drawing.Icon IconNeutralIco {
             get {
-                object obj = ResourceManager.GetObject("IconNeutral", resourceCulture);
+                object obj = ResourceManager.GetObject("IconNeutralIco", resourceCulture);
                 return ((System.Drawing.Icon)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap IconNeutralPng {
+            get {
+                object obj = ResourceManager.GetObject("IconNeutralPng", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
             }
         }
         

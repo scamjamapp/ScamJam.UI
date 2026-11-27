@@ -10,15 +10,15 @@ namespace ScamJam.UI
         #region Instance Fields
 
 
-        private StatusWindow _status;
-        protected StatusWindow Status
+        private TrayForm _status;
+        protected TrayForm Status
         {
             get { return _status; }
             set { _status = value; }
         }
 
-        private SettingsDialog _settings;
-        private SettingsDialog Settings
+        private SettingsForm _settings;
+        private SettingsForm Settings
         {
             get { return _settings; }
             set { _settings = value; }
@@ -30,7 +30,7 @@ namespace ScamJam.UI
 
         public CustomApplicationContext()
         {
-            this.TrayIcon.Icon = Properties.Resources.IconNeutral;
+            this.TrayIcon.Icon = Properties.Resources.IconNeutralIco;
 
             this.ContextMenu.Items.Add("&Open Settings...", null, this.SettingsContextMenuClickHandler).Font = new Font(this.ContextMenu.Font, FontStyle.Bold);
             this.ContextMenu.Items.Add("-");
@@ -45,9 +45,9 @@ namespace ScamJam.UI
         {
             if (e.Button == MouseButtons.Left)
             {
-                if (Utilities.GetOpenFormInstance<StatusWindow>() is null)
+                if (Utilities.GetOpenFormInstance<TrayForm>() is null)
                 {
-                    Status = new StatusWindow();
+                    Status = new TrayForm();
                     Status.Show();
                     Status.Activate();
                 }
@@ -69,7 +69,7 @@ namespace ScamJam.UI
 
         internal void SettingsContextMenuClickHandler(object sender, EventArgs eventArgs)
         {
-            Status = new StatusWindow();
+            Status = new TrayForm();
             Status.ShowSettings();
         }
 
