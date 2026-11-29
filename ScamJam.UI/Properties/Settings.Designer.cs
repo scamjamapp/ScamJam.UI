@@ -35,5 +35,17 @@ namespace ScamJam.UI.Properties {
                 this["trustedContacts"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("False")]
+        public bool totpEnabled {
+            get {
+                return ((bool)(this["totpEnabled"]));
+            }
+            set {
+                this["totpEnabled"] = value;
+            }
+        }
     }
 }

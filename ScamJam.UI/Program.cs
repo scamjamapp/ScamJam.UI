@@ -14,8 +14,7 @@ namespace ScamJam.UI
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
             Application.SetColorMode(SystemColorMode.System);
-            AntdUI.Config.TextRenderingHighQuality = true;
-            AntdUI.Config.TextRenderingHint = System.Drawing.Text.TextRenderingHint.AntiAliasGridFit;
+            AntdUI.Config.TextRenderingHint = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
             Application.Run(new CustomApplicationContext());
         }
     }

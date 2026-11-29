@@ -14,7 +14,6 @@ namespace ScamJam.UI
         public SettingsForm()
         {
             InitializeComponent();
-            //SetSafetyCodeButtonText();
         }
 
         protected override void OnShown(EventArgs e)
@@ -44,38 +43,5 @@ namespace ScamJam.UI
             settingsForm_FillPanel.Controls.Add(controlToDisplay);
         }
 
-        //private void SetSafetyCodeButtonText()
-        //{
-        //    var totpState = Totp.IsTotpSecretPresent();
-
-        //    if (totpState == Totp.TotpState.NotPresent)
-        //    {
-        //        this.safetyCodeButton.Text = "Enable safety code";
-        //    }
-        //    else if (totpState == Totp.TotpState.NotPresent)
-        //    {
-        //        this.safetyCodeButton.Text = "Disable safety code";
-        //    }
-        //    else if (totpState == Totp.TotpState.Invalid)
-        //    {
-        //        Totp.HandleTotpInvalidState();
-        //    }
-        //}
-
-        //private void safetyCodeButton_Click(object sender, EventArgs e)
-        //{
-        //    var totpState = Totp.IsTotpSecretPresent();
-
-        //    if (totpState == Totp.TotpState.NotPresent)
-        //    {
-        //        var qrCode = Totp.SetTotpSecret();
-
-        //    }
-        //    else if (totpState == Totp.TotpState.NotPresent)
-        //    {
-        //        this.safetyCodeButton.Text = "Disable safety code";
-        //    }
-
-        //}
     }
 }

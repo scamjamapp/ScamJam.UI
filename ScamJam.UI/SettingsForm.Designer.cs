@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            AntdUI.MenuItem menuItem5 = new AntdUI.MenuItem();
-            AntdUI.MenuItem menuItem6 = new AntdUI.MenuItem();
-            AntdUI.MenuItem menuItem7 = new AntdUI.MenuItem();
-            AntdUI.MenuItem menuItem8 = new AntdUI.MenuItem();
+            AntdUI.MenuItem menuItem1 = new AntdUI.MenuItem();
+            AntdUI.MenuItem menuItem2 = new AntdUI.MenuItem();
+            AntdUI.MenuItem menuItem3 = new AntdUI.MenuItem();
+            AntdUI.MenuItem menuItem4 = new AntdUI.MenuItem();
             settingsForm_PageHeader = new AntdUI.PageHeader();
             settingsForm_Menu = new AntdUI.Menu();
             settingsForm_FillPanel = new AntdUI.Panel();
@@ -43,10 +43,11 @@
             settingsForm_PageHeader.Font = new Font("Segoe UI Variable Display", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             settingsForm_PageHeader.Icon = Properties.Resources.IconNeutralPng;
             settingsForm_PageHeader.Location = new Point(0, 0);
-            settingsForm_PageHeader.Margin = new Padding(4, 2, 4, 2);
+            settingsForm_PageHeader.Margin = new Padding(2, 1, 2, 1);
+            settingsForm_PageHeader.MaximizeBox = false;
             settingsForm_PageHeader.Name = "settingsForm_PageHeader";
             settingsForm_PageHeader.ShowButton = true;
-            settingsForm_PageHeader.Size = new Size(1580, 64);
+            settingsForm_PageHeader.Size = new Size(858, 30);
             settingsForm_PageHeader.SubText = "Settings";
             settingsForm_PageHeader.TabIndex = 0;
             settingsForm_PageHeader.Text = "ScamJam";
@@ -56,22 +57,26 @@
             settingsForm_Menu.Dock = DockStyle.Left;
             settingsForm_Menu.Font = new Font("Segoe UI Variable Display", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             settingsForm_Menu.Gap = 14;
-            menuItem5.IconSvg = "UserOutlined";
-            menuItem5.Text = "Trusted Contacts";
-            menuItem6.IconSvg = "GlobalOutlined";
-            menuItem6.Text = "Network Protection";
-            menuItem7.IconSvg = "SafetyOutlined";
-            menuItem7.Text = "Scam Protection";
-            menuItem8.IconSvg = "InfoCircleOutlined";
-            menuItem8.Text = "About ScamJam";
-            settingsForm_Menu.Items.Add(menuItem5);
-            settingsForm_Menu.Items.Add(menuItem6);
-            settingsForm_Menu.Items.Add(menuItem7);
-            settingsForm_Menu.Items.Add(menuItem8);
-            settingsForm_Menu.Location = new Point(0, 64);
-            settingsForm_Menu.Margin = new Padding(4, 2, 4, 2);
+            menuItem1.IconSvg = "UserOutlined";
+            menuItem1.Name = "trustedContacts";
+            menuItem1.Text = "Trusted Contacts";
+            menuItem2.IconSvg = "GlobalOutlined";
+            menuItem2.Name = "networkProtection";
+            menuItem2.Text = "Network Protection";
+            menuItem3.IconSvg = "SafetyOutlined";
+            menuItem3.Name = "scamProtection";
+            menuItem3.Text = "Scam Protection";
+            menuItem4.IconSvg = "InfoCircleOutlined";
+            menuItem4.Name = "aboutScamJam";
+            menuItem4.Text = "About ScamJam";
+            settingsForm_Menu.Items.Add(menuItem1);
+            settingsForm_Menu.Items.Add(menuItem2);
+            settingsForm_Menu.Items.Add(menuItem3);
+            settingsForm_Menu.Items.Add(menuItem4);
+            settingsForm_Menu.Location = new Point(0, 30);
+            settingsForm_Menu.Margin = new Padding(2, 1, 2, 1);
             settingsForm_Menu.Name = "settingsForm_Menu";
-            settingsForm_Menu.Size = new Size(407, 811);
+            settingsForm_Menu.Size = new Size(219, 401);
             settingsForm_Menu.TabIndex = 2;
             settingsForm_Menu.Text = "menu1";
             settingsForm_Menu.SelectChanged += settingsForm_Menu_SelectChanged;
@@ -79,22 +84,21 @@
             // settingsForm_FillPanel
             // 
             settingsForm_FillPanel.Dock = DockStyle.Fill;
-            settingsForm_FillPanel.Location = new Point(407, 64);
-            settingsForm_FillPanel.Margin = new Padding(6);
+            settingsForm_FillPanel.Location = new Point(219, 30);
             settingsForm_FillPanel.Name = "settingsForm_FillPanel";
-            settingsForm_FillPanel.Size = new Size(1173, 811);
+            settingsForm_FillPanel.Size = new Size(639, 401);
             settingsForm_FillPanel.TabIndex = 3;
             settingsForm_FillPanel.Text = "panel1";
             // 
             // SettingsForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1580, 875);
+            ClientSize = new Size(858, 431);
             Controls.Add(settingsForm_FillPanel);
             Controls.Add(settingsForm_Menu);
             Controls.Add(settingsForm_PageHeader);
-            Margin = new Padding(4, 2, 4, 2);
+            Margin = new Padding(2, 1, 2, 1);
             Name = "SettingsForm";
             Resizable = false;
             Text = "Form1";
